@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
       - run: nix build
       # https://github.com/actions/upload-pages-artifact?tab=readme-ov-file#file-permissions
       - name: fix permissions
